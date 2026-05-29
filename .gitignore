@@ -1,0 +1,24 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Runtime state
+.print_automation/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local print folders (optional — remove these lines if you want to track gcode in git)
+Queue/*.gcode
+Queue/*.gco
+Queue/*.g
+Completed Prints/*.gcode
+Completed Prints/*.gco
+Completed Prints/*.g
